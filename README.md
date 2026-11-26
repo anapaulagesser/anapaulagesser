@@ -1,107 +1,67 @@
-cd chat-angular
-git init
-git remote add origin https://github.com/anapaulagesser/chat-angular.git
-git add .
-git commit -m "Primeiro commit do chat Angular"
-git branch -M main
-git push -u origin main
 
-npx ng new chat-angular
-cd chat-angular
-ng serve
-import { Component } from '@angular/core';
+<div align="center">
 
-@Component({
-  selector: 'app-root',
-  templateUrl: './app.component.html',
-  styleUrls: ['./app.component.css']
-})
-export class AppComponent {
-  mensagemDigitada = '';
-  mensagens: { texto: string, autor: 'atendente' | 'voce' }[] = [
-    { texto: 'Blabla blabla blabla', autor: 'atendente' },
-    { texto: 'Blabla blabla blabla', autor: 'atendente' },
-    { texto: 'Blabla blabla blabla', autor: 'voce' },
-    { texto: 'Blabla blabla blabla', autor: 'voce' }
-  ];
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:30232B,100:A85D79&height=180&section=header&text=Ana%20Gesser&fontSize=45&fontColor=FFF1F5&fontAlignY=38" alt="Ana Gesser"/>
 
-  enviarMensagem() {
-    if (this.mensagemDigitada.trim() !== '') {
-      this.mensagens.push({ texto: this.mensagemDigitada, autor: 'voce' });
-      this.mensagemDigitada = '';
-    }
-  }
-}
-<div class="chat-container">
-  <h2>Atendimento on-line</h2>
-  <div class="mensagens">
-    <div *ngFor="let msg of mensagens" [ngClass]="msg.autor">
-      <strong *ngIf="msg.autor === 'atendente'">Atendente diz:</strong>
-      <strong *ngIf="msg.autor === 'voce'">Você diz:</strong>
-      <div class="msg-box">{{ msg.texto }}</div>
-    </div>
-  </div>
+### Computer Engineering Student | Software Developer
 
-  <div class="entrada">
-    <input type="text" [(ngModel)]="mensagemDigitada" placeholder="Digite sua mensagem..." />
-    <button (click)="enviarMensagem()">ENVIAR</button>
-  </div>
+Santa Catarina, Brazil
+
 </div>
-.chat-container {
-  width: 400px;
-  margin: 0 auto;
-  border: 2px solid #000;
-  padding: 10px;
-  font-family: sans-serif;
-}
 
-h2 {
-  color: purple;
-}
+## About me
 
-.mensagens {
-  min-height: 200px;
-  margin-bottom: 10px;
-}
+I'm a Computer Engineering student and software developer from Brazil.
 
-.atendente, .voce {
-  margin: 10px 0;
-}
+I'm currently developing my skills through professional, academic and personal projects, with a focus on software development, databases and software architecture.
 
-.msg-box {
-  border: 1px solid #888;
-  padding: 5px 10px;
-  margin-top: 2px;
-  background-color: #f4f4f4;
-  display: inline-block;
-  max-width: 100%;
-}
+I'm also interested in cybersecurity and continuously exploring new technologies.
 
-.entrada {
-  display: flex;
-}
+## Languages & Technologies
 
-input[type="text"] {
-  flex: 1;
-  padding: 5px;
-}
+### Programming Languages
 
-button {
-  padding: 5px 10px;
-  margin-left: 5px;
-  color: green;
-  font-weight: bold;
-}
-import { NgModule } from '@angular/core';
-import { BrowserModule } from '@angular/platform-browser';
-import { FormsModule } from '@angular/forms'; // importe aqui
+![JavaScript](https://img.shields.io/badge/JavaScript-30232B?style=for-the-badge&logo=javascript&logoColor=F1CBD8)
+![TypeScript](https://img.shields.io/badge/TypeScript-30232B?style=for-the-badge&logo=typescript&logoColor=F1CBD8)
+![Python](https://img.shields.io/badge/Python-30232B?style=for-the-badge&logo=python&logoColor=F1CBD8)
+![Java](https://img.shields.io/badge/Java-30232B?style=for-the-badge&logo=openjdk&logoColor=F1CBD8)
 
-import { AppComponent } from './app.component';
+### Frontend
 
-@NgModule({
-  declarations: [AppComponent],
-  imports: [BrowserModule, FormsModule], // adicione aqui
-  providers: [],
-  bootstrap: [AppComponent]
-})
-export class AppModule { }
+![HTML5](https://img.shields.io/badge/HTML5-A85D79?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-A85D79?style=for-the-badge&logo=css&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-A85D79?style=for-the-badge&logo=angular&logoColor=white)
+
+### Backend & Databases
+
+![Node.js](https://img.shields.io/badge/Node.js-30232B?style=for-the-badge&logo=nodedotjs&logoColor=F1CBD8)
+![NestJS](https://img.shields.io/badge/NestJS-30232B?style=for-the-badge&logo=nestjs&logoColor=F1CBD8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30232B?style=for-the-badge&logo=postgresql&logoColor=F1CBD8)
+![SQL](https://img.shields.io/badge/SQL-30232B?style=for-the-badge&logoColor=F1CBD8)
+
+### Development Tools
+
+![Git](https://img.shields.io/badge/Git-A85D79?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-A85D79?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-A85D79?style=for-the-badge&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-A85D79?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-A85D79?style=for-the-badge)
+![WebStorm](https://img.shields.io/badge/WebStorm-A85D79?style=for-the-badge&logo=webstorm&logoColor=white)
+
+## Currently Learning
+
+- Software Architecture
+- Frontend & Backend Development
+- Database Design
+- Cybersecurity
+- Software Testing and Best Practices
+
+## Projects
+
+Currently building my personal portfolio through practical projects, exploring different technologies and improving my software development skills.
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:30232B,100:A85D79&height=100&section=footer" alt="Footer"/>
+
+</div>
